@@ -3,6 +3,9 @@
 An interactive Shiny web application that brings the Titanic dataset to life with modern UI polish, dynamic filters, and a rare **Story Mode** feature.
 
  **Live app link :** [Titanic Survival Dashboard](https://josephy1714.shinyapps.io/titanicdashboard/)
+  Navigation Note
+- The dashboard is **optimized for PC/Desktop** use, where navigation and layout are clear and smooth.  
+- On mobile devices, for the best experience, **switch to “Desktop Site” mode** in your browser. This ensures all filters, plots, and Story Mode elements display correctly.  
 
 ---
 
