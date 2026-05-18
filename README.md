@@ -42,7 +42,7 @@ This project explores the Titanic dataset through an engaging dashboard that com
 ##  Deployment
 The app is hosted on **[shinyapps.io](https://www.shinyapps.io)**.  
 To redeploy:
-1. Place `app.R` and `titanic_clean.csv` in the same folder.  
+1. Place `app.R` and `titanic_filtered.csv` in the same folder.  
 2. Install and configure the `rsconnect` package.  
 3. Run `rsconnect::deployApp()` from R.  
 
